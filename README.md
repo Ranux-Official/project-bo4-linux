@@ -27,7 +27,7 @@ Automated, modular Bash setup suite for running **Call of Duty: Black Ops 4** wi
 
 1. Download the latest archive from the **Releases** page (`.tar.gz`, `.tar.xz`, or `.tar.zst`) or clone this repository:
    ```bash
-   git clone [https://github.com/Ranux-Official/project-bo4-linux.git](https://github.com/Ranux-Official/project-bo4-linux.git)
+   git clone https://github.com/Ranux-Official/project-bo4-linux.git
    cd project-bo4-linux
    ```
 2. Make the scripts executable and run `Setup.sh`:

@@ -1,0 +1,5 @@
+INFO.MD
+config.json
+*.tar.gz
+*.tar.xz
+*.tar.zst

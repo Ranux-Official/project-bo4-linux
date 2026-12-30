@@ -93,7 +93,7 @@ Run the built-in repair and diagnostics first:
 
 If the Shield Launcher shows a blank or black window, try `BO4_WV2_WIN7=1 ./scripts/Setup.sh --repair` or switch to the latest GE-Proton via menu option `4`.
 
-If you want to report a bug, see [ISSUE.md](ISSUE.md) for the logs to include.
+If you want to report a bug, see [bug-report.md](.github/ISSUE_TEMPLATE/bug-report.md) for the logs to include.
 
 ## Credits and links
 

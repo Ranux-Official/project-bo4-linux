@@ -10,7 +10,7 @@ Before opening a GitHub Issue, please run repair and diagnostics once:
 ./scripts/Setup.sh --diagnostics
 ```
 
-If the problem still occurs, follow the instructions and log checklist in [ISSUE.md](ISSUE.md) when creating your issue.
+If the problem still occurs, follow the instructions and log checklist in [bug-report.md](.github/ISSUE_TEMPLATE/bug-report.md) when creating your issue.
 
 ## Suggesting Enhancements
 Feel free to open a GitHub Issue to suggest new features, Proton workarounds, or script improvements.
